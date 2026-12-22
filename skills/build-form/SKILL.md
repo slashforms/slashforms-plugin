@@ -13,7 +13,7 @@ Get to a draft the person can open, then stop. What the public sees changes only
 |---|---|---|
 | `publish_form` | The whole draft goes live at once, including edits someone else left in it. No tool unpublishes it. | The preview link, and what is new compared with the live form |
 | `update_form` with `accepting_responses`, `opens_at`, `closes_at`, `closed_message` or `response_limit` | The live form opens, closes or changes straight away. There is no draft step. | The setting, and the exact message visitors will see |
-| `update_form` with `notify_on_response` or `notification_emails` | Answers start or stop going to those addresses straight away. | The full list of addresses |
+| `update_form` with `notify_on_response` or `notification_emails` | Answers start or stop being emailed straight away. While it is on, the form's owner always gets them, and `notification_emails` only adds people. New forms start with it on. | Everyone who will get them, the owner included |
 
 End your turn with one question, such as "Shall I publish it?", and make the call only after they answer. Their yes covers what you showed them. If the draft changes after that, ask again.
 
@@ -37,6 +37,7 @@ End your turn with one question, such as "Shall I publish it?", and make the cal
 ## Reply with
 
 - The preview link. It works for 7 days, and anyone who has it can see the draft.
+- Where the look comes from. A form with no `theme` takes the logo, colours and fonts of the workspace's brand kit, and these tools can't show you that kit. Say so, and ask them to check the logo and colours in the preview.
 - The questions, and what you decided on their behalf.
 - What only they can supply: missing facts, photos of their own, or a connection to finish. Integrations and payments are connected in the SlashForms dashboard, and an integration you add stays off until they finish it there.
 - One question: publish it, or change something?

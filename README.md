@@ -36,7 +36,7 @@ Claude asks you before each of these.
 |---|---|
 | Publish a form | The draft form and its landing page become public. |
 | Open or close a form, set its dates, limit or closed message | The live form changes at once. |
-| Change who gets response emails | Answers are emailed to those addresses. |
+| Change who gets response emails | Answers are emailed to those addresses, and to the form's owner while response emails are on. |
 | Move a response to another stage | The stage's emails and messages can go out, and your connected apps are told. |
 | Assign a response, or check someone in | The record changes at once, and your connected apps are told. |
 

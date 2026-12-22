@@ -20,6 +20,12 @@ Answer from the data, say how much of it you read, and get a yes before you chan
 
 Keep anyone unclear, such as "not sure yet", off the list and name them separately. End your turn with one question, and make the first change only after they answer it. One yes covers that list and nothing more. If they are in a hurry, keep it to a few lines so they can answer in one word.
 
+### When the stage doesn't exist yet
+
+`set_outcome_pipeline` saves stages to the form's draft and replaces the whole list, so include the stages they want to keep. `list_outcome_steps` shows only live stages. New ones don't appear there, and nobody can be moved into them, until the form is published.
+
+Publishing also makes every other draft change live, and it can't be undone from here. So save the stages, call `create_preview_link`, then ask for both in one question: publish the form with these stages, and move the people on the list.
+
 ## Pick the right source
 
 | Question | Use | Watch for |
