@@ -5,7 +5,14 @@
   "author": "Slash AI",
   "homepage": "https://slashforms.ai",
   "license": "MIT",
-  "keywords": ["forms", "landing pages", "surveys", "event registration", "bookings", "responses"],
+  "keywords": [
+    "forms",
+    "landing pages",
+    "surveys",
+    "event registration",
+    "bookings",
+    "responses"
+  ],
   "skills": "./skills/",
   "mcpServers": {
     "slashforms": {
@@ -15,7 +22,33 @@
   "interface": {
     "displayName": "SlashForms",
     "shortDescription": "Build forms and landing pages, and read your responses",
+    "longDescription": "SlashForms turns one sentence into a landing page, a form and the follow-up. Describe a form or page and get a private preview link, publish it when you say so, see what people answered and where they drop off, and move or assign responses. You sign in to your own SlashForms account and choose what Kimi may do. It can't delete forms, take payments or refund anyone.",
     "developerName": "Slash AI",
-    "websiteURL": "https://slashforms.ai"
+    "websiteURL": "https://slashforms.ai",
+    "iconUrl": "https://raw.githubusercontent.com/slashforms/slashforms-plugin/main/assets/icon.png",
+    "category": "PRODUCTIVITY",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Make a draft contact form with name, email and message. Don't publish it yet.",
+      "List my forms.",
+      "Show the five newest responses to my latest form."
+    ],
+    "mcpOverrides": {
+      "slashforms": {
+        "displayName": "SlashForms",
+        "description": "Your SlashForms forms, landing pages, responses and analytics."
+      }
+    },
+    "skillOverrides": {
+      "build-form": {
+        "displayName": "Build a form",
+        "description": "Create, edit, preview and publish forms and their landing pages."
+      },
+      "review-responses": {
+        "displayName": "Review responses",
+        "description": "Read, summarise and act on form responses and analytics."
+      }
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "displayName": "SlashForms",
+  "shortDescription": "创建表单和落地页，查看并分析回复",
+  "longDescription": "SlashForms 只需一句话，就能生成落地页、表单和后续跟进。描述你想要的表单或页面，即可获得私密预览链接，并在你确认后发布；你还可以查看大家的回答和流失环节，移动或分配回复。你使用自己的 SlashForms 账号登录，并自行决定 Kimi 可以执行哪些操作。它不能删除表单、收款或退款。",
+  "developerName": "Slash AI",
+  "tryPrompts": [
+    "创建一个包含姓名、邮箱和留言的联系表单草稿，先不要发布。",
+    "列出我的表单。",
+    "显示我最新表单的最近五条回复。"
+  ],
+  "mcpOverrides": {
+    "slashforms": {
+      "displayName": "SlashForms",
+      "description": "你的 SlashForms 表单、落地页、回复和数据分析。"
+    }
+  },
+  "skillOverrides": {
+    "build-form": {
+      "displayName": "创建表单",
+      "description": "创建、编辑、预览和发布表单及其落地页。"
+    },
+    "review-responses": {
+      "displayName": "查看回复",
+      "description": "阅读、总结并处理表单回复和分析数据。"
+    }
+  }
+}
