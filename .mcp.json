@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slashforms": {
+      "type": "http",
+      "url": "https://api.slashforms.ai/v1/mcp"
+    }
+  }
+}
