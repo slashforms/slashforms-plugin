@@ -1,0 +1,17 @@
+{
+  "name": "slashforms",
+  "displayName": "SlashForms",
+  "version": "1.0.0",
+  "description": "Build forms and landing pages in SlashForms, publish them when you say so, and find out what your responses are telling you.",
+  "author": {
+    "name": "Slash AI",
+    "email": "hello@slashforms.ai"
+  },
+  "homepage": "https://slashforms.ai",
+  "repository": "https://github.com/slashforms/slashforms-plugin",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": ["forms", "landing pages", "surveys", "event registration", "bookings", "responses"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

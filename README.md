@@ -4,6 +4,8 @@ Build forms and landing pages in SlashForms by describing them, publish them whe
 
 SlashForms turns a sentence into a landing page, a form and the follow-up after someone fills it in. This plugin connects Claude to your SlashForms account and teaches it how to use the account carefully: it shows you a draft before anything goes live, and asks before it changes a response from a real person.
 
+The same plugin works in Cursor and Kimi Code. Where this page says Claude, read the assistant you use.
+
 ## What you can ask
 
 - "Make a landing page and sign-up form for my bread-baking workshop on 13 February, £45 a person, 12 places."
@@ -22,7 +24,10 @@ The plugin is plain text. It contains no scripts, hooks or programs, and runs no
 
 ## Set up
 
-1. Add the plugin, then connect SlashForms from the plugin's page. In Claude Code, run `/mcp` and choose SlashForms.
+1. Add the plugin and connect SlashForms:
+   - **Claude:** connect it from the plugin's page. In Claude Code, run `/mcp` and choose SlashForms.
+   - **Cursor:** open **Customize**, find the SlashForms server and connect it.
+   - **Kimi Code:** run `/plugins install https://github.com/slashforms/slashforms-plugin`, then `/reload`.
 2. Sign in to SlashForms, or create a free account at [slashforms.ai](https://slashforms.ai).
 3. Choose what Claude may do, then select Allow. You can leave out changing forms or reading responses, and Claude won't have those tools.
 
