@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "slashforms",
+  "version": "1.0.0",
+  "description": "Make a hosted landing page and form in your SlashForms account from a sentence, publish it when you say so, then read the responses and see where people drop off. It doesn't write form code in your codebase.",
+  "author": {
+    "name": "Slash AI",
+    "email": "hello@slashforms.ai",
+    "url": "https://slashforms.ai"
+  },
+  "homepage": "https://slashforms.ai/docs/mcp/",
+  "repository": "https://github.com/slashforms/slashforms-plugin",
+  "license": "MIT",
+  "keywords": [
+    "slashforms",
+    "hosted landing page",
+    "hosted form",
+    "waitlist page",
+    "hosted survey",
+    "form responses",
+    "form analytics",
+    "form drop-off"
+  ]
+}
