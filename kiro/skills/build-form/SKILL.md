@@ -7,6 +7,8 @@ description: Create, edit, preview, publish, close or reopen forms and their lan
 
 Get to a draft the person can open, then stop. What the public sees changes only after they have seen exactly what will change and said yes.
 
+If the SlashForms tools are missing or ask for sign-in, stop: ask the person to sign in (in Kiro CLI, `/mcp`), then carry on. Don't save a draft to their project or read Kiro's own settings instead.
+
 ## Ask before anything goes live
 
 | Call | What happens | Show them first |

@@ -7,6 +7,8 @@ description: Read, summarise, compare and act on responses and analytics from Sl
 
 Answer from the data, say how much of it you read, and get a yes before you change anything about a real person.
 
+If the SlashForms tools are missing or ask for sign-in, stop: ask the person to sign in (in Kiro CLI, `/mcp`), then carry on. Don't save a draft to their project or read Kiro's own settings instead.
+
 ## Ask before changing a response
 
 `move_submission_outcome`, `assign_submission` and `check_in_attendee` act on real people straight away. There is no draft step. A move can send the emails or messages set up on that stage, moving someone back doesn't unsend them, and no tool undoes a check-in. Connected apps hear about all three. These tools can't show you which messages a stage sends.
