@@ -1,0 +1,16 @@
+{
+  "name": "slashforms",
+  "version": "1.0.0",
+  "description": "One sentence becomes a landing page, a form and the follow-up. Get a private preview link, publish when you say so, then ask who signed up and where people dropped off. Sign in with /mcp auth slashforms.",
+  "mcpServers": {
+    "slashforms": {
+      "type": "http",
+      "url": "https://api.slashforms.ai/v1/mcp",
+      "oauth": {
+        "clientId": "dcr.eyJjbGllbnRfbmFtZSI6IkdlbWluaSBDTEkgTUNQIENsaWVudCIsInJlZGlyZWN0X3VyaXMiOlsiaHR0cDovL2xvY2FsaG9zdC9vYXV0aC9jYWxsYmFjayJdfQ",
+        "authorizationUrl": "https://app.slashforms.ai/oauth/authorize",
+        "tokenUrl": "https://api.slashforms.ai/oauth/token"
+      }
+    }
+  }
+}
